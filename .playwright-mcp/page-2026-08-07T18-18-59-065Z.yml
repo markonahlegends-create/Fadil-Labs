@@ -1,0 +1,228 @@
+- generic [ref=e3]:
+  - generic [ref=e6] [cursor=pointer]:
+    - generic [ref=e7]: LOADING
+    - generic [ref=e9]: LOADING
+    - generic [ref=e11]: LOADING
+    - generic [ref=e13]: LOADING
+    - generic [ref=e15]: LOADING
+    - generic [ref=e17]: LOADING
+    - generic [ref=e19]: LOADING
+    - generic [ref=e21]: LOADING
+    - generic [ref=e23]: LOADING
+    - generic [ref=e25]: LOADING
+    - generic [ref=e27]: LOADING
+    - generic [ref=e29]: LOADING
+  - banner [ref=e31]:
+    - generic [ref=e32]:
+      - generic [ref=e33]:
+        - link "FADIL" [ref=e34] [cursor=pointer]:
+          - /url: "#"
+        - generic [ref=e35]: fadilbinmadisa@gmail.com
+      - navigation [ref=e39]:
+        - link "About" [ref=e40] [cursor=pointer]:
+          - /url: "#about"
+        - link "Archive" [ref=e41] [cursor=pointer]:
+          - /url: "#archive"
+        - link "Services" [ref=e42] [cursor=pointer]:
+          - /url: "#services"
+        - link "Contact" [ref=e43] [cursor=pointer]:
+          - /url: "#contact"
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - link "GitHub" [ref=e46] [cursor=pointer]:
+            - /url: https://github.com/markonahlegends-create
+          - link "LinkedIn" [ref=e49] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/fadil-sob/
+          - link "Threads" [ref=e52] [cursor=pointer]:
+            - /url: https://www.threads.com/@nofiatiayu2026
+          - link "TikTok" [ref=e55] [cursor=pointer]:
+            - /url: https://www.tiktok.com/@nofiati.ayu
+          - link "WhatsApp" [ref=e58] [cursor=pointer]:
+            - /url: https://wa.me/081927157103?text=Halo%20Fadil%20Labs%2C%20saya%20tertarik%20dengan%20layanan%20Anda.
+            - generic [ref=e61]: "081927157103"
+          - button "Translate" [ref=e63]:
+            - generic [ref=e67]: 🇺🇸 English
+        - generic [ref=e68]: Available 2026
+  - main [ref=e73]:
+    - generic [ref=e75]:
+      - generic [ref=e76]:
+        - heading "Full-Stack Developer" [level=2] [ref=e77]
+        - paragraph [ref=e78]: Building high-performance web & application architecture, responsive, and ready for industrial scale.
+        - generic [ref=e79]:
+          - generic [ref=e80] [cursor=pointer]: ⚡ 99/100 PageSpeed
+          - generic [ref=e81] [cursor=pointer]: 10 Years Experience
+      - generic [ref=e84]:
+        - generic [ref=e85]:
+          - link "GitHub" [ref=e86] [cursor=pointer]:
+            - /url: https://github.com/markonahlegends-create
+          - link "LinkedIn" [ref=e89] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/fadil-sob/
+          - link "Threads" [ref=e92] [cursor=pointer]:
+            - /url: https://www.threads.com/@nofiatiayu2026
+          - link "TikTok" [ref=e95] [cursor=pointer]:
+            - /url: https://www.tiktok.com/@nofiati.ayu
+        - img "Fadil Labs" [ref=e101]
+      - generic [ref=e102]:
+        - heading "AI Content Engine" [level=2] [ref=e103]
+        - paragraph [ref=e104]: Producing media assets, promo videos, and automated workflows based on the latest generative AI.
+        - generic [ref=e105]:
+          - generic [ref=e106] [cursor=pointer]: 🤖 Prompt Architect
+          - generic [ref=e107] [cursor=pointer]: Video & Image AI
+    - generic [ref=e110]:
+      - heading "ABOUT" [level=2] [ref=e111]
+      - generic [ref=e112]:
+        - paragraph [ref=e113]: Fadil Labs is a digital studio focused on modern web application development, AI content, and business automation. With over 10 years of experience, we help companies and brands adopt technology for sustainable growth.
+        - paragraph [ref=e114]: Our approach combines clean editorial aesthetics with solid technical architecture. Every project is built to high performance standards, from 99+ PageSpeed scores to seamless AI integration.
+        - paragraph [ref=e115]: We believe the best technology is the one you don't notice—it should feel natural, fast, and have a direct impact on your business results.
+    - generic [ref=e118]:
+      - heading "ARCHIVE" [level=2] [ref=e119]
+      - paragraph [ref=e120]: Project archive and past works.
+    - generic [ref=e159]:
+      - generic [ref=e160]:
+        - heading "SELECTED WORKS" [level=2] [ref=e161]
+        - paragraph [ref=e162]: A collection of chosen projects that have been completed.
+      - generic [ref=e163]:
+        - link "Nexa Commerce Platform NEXA COMMERCE PLATFORM Headless commerce architecture dengan Next.js dan integrasi multi-payment gateway. E-Commerce 2024 99/100 PageSpeed" [ref=e164] [cursor=pointer]:
+          - /url: https://nexa-commerce.vercel.app
+          - img "Nexa Commerce Platform" [ref=e166]
+          - generic [ref=e167]:
+            - generic [ref=e168]:
+              - generic [ref=e169]:
+                - heading "NEXA COMMERCE PLATFORM" [level=3] [ref=e170]
+                - paragraph [ref=e171]: Headless commerce architecture dengan Next.js dan integrasi multi-payment gateway.
+              - generic [ref=e172]: E-Commerce
+            - generic [ref=e173]:
+              - generic [ref=e174]: "2024"
+              - generic [ref=e176]: 99/100 PageSpeed
+        - link "Aura AI Dashboard AURA AI DASHBOARD Dashboard analytics real-time dengan predictive AI model dan visualisasi data. AI / Analytics 2024 +140% Conversion" [ref=e177] [cursor=pointer]:
+          - /url: https://aura-ai-dashboard.vercel.app
+          - img "Aura AI Dashboard" [ref=e179]
+          - generic [ref=e180]:
+            - generic [ref=e181]:
+              - generic [ref=e182]:
+                - heading "AURA AI DASHBOARD" [level=3] [ref=e183]
+                - paragraph [ref=e184]: Dashboard analytics real-time dengan predictive AI model dan visualisasi data.
+              - generic [ref=e185]: AI / Analytics
+            - generic [ref=e186]:
+              - generic [ref=e187]: "2024"
+              - generic [ref=e189]: +140% Conversion
+        - link "Flux Automation Hub FLUX AUTOMATION HUB Sistem otomatisasi workflow untuk operasional bisnis skala enterprise. Automation 2023 -65% Manual Work" [ref=e190] [cursor=pointer]:
+          - /url: https://flux-automation-hub.vercel.app
+          - img "Flux Automation Hub" [ref=e192]
+          - generic [ref=e193]:
+            - generic [ref=e194]:
+              - generic [ref=e195]:
+                - heading "FLUX AUTOMATION HUB" [level=3] [ref=e196]
+                - paragraph [ref=e197]: Sistem otomatisasi workflow untuk operasional bisnis skala enterprise.
+              - generic [ref=e198]: Automation
+            - generic [ref=e199]:
+              - generic [ref=e200]: "2023"
+              - generic [ref=e202]: "-65% Manual Work"
+        - link "Prism Studio CMS PRISM STUDIO CMS Headless CMS dengan editor visual generasi berikutnya untuk tim kreatif. SaaS / CMS 2023 3x Faster Deploy" [ref=e203] [cursor=pointer]:
+          - /url: https://prism-studio-cms.vercel.app
+          - img "Prism Studio CMS" [ref=e205]
+          - generic [ref=e206]:
+            - generic [ref=e207]:
+              - generic [ref=e208]:
+                - heading "PRISM STUDIO CMS" [level=3] [ref=e209]
+                - paragraph [ref=e210]: Headless CMS dengan editor visual generasi berikutnya untuk tim kreatif.
+              - generic [ref=e211]: SaaS / CMS
+            - generic [ref=e212]:
+              - generic [ref=e213]: "2023"
+              - generic [ref=e215]: 3x Faster Deploy
+    - generic [ref=e217]:
+      - generic [ref=e218]:
+        - heading "SERVICES" [level=2] [ref=e219]
+        - paragraph [ref=e220]: Click the card to see tech stack and value proposition details.
+      - generic [ref=e221]:
+        - generic [ref=e223] [cursor=pointer]:
+          - generic [ref=e224]:
+            - button "Turn card" [ref=e230]
+            - heading "Web & App Architecture" [level=3] [ref=e233]
+            - paragraph [ref=e234]: Modern web application architecture with React, Vite, and 99+ PageSpeed performance standards.
+            - generic [ref=e235]:
+              - generic [ref=e236]: React
+              - generic [ref=e237]: Vite
+              - generic [ref=e238]: 99+ PageSpeed
+          - generic [ref=e239]:
+            - button "Turn back" [ref=e245]
+            - heading "Web & App Architecture" [level=3] [ref=e248]
+            - generic [ref=e249]:
+              - paragraph [ref=e250]: Tech Stack
+              - generic [ref=e251]:
+                - generic [ref=e252]: React
+                - generic [ref=e253]: Vite
+                - generic [ref=e254]: Next.js
+                - generic [ref=e255]: TypeScript
+                - generic [ref=e256]: Tailwind CSS
+                - generic [ref=e257]: PageSpeed
+            - paragraph [ref=e259]: Maximum performance and scalability without compromise for the best user experience.
+            - generic [ref=e260]: Ready to deploy
+        - generic [ref=e265] [cursor=pointer]:
+          - generic [ref=e266]:
+            - button "Turn card" [ref=e272]
+            - heading "AI Content Engine" [level=3] [ref=e275]
+            - paragraph [ref=e276]: Video, image, and automatic workflow generation for production-ready content.
+            - generic [ref=e277]:
+              - generic [ref=e278]: Video
+              - generic [ref=e279]: Image
+              - generic [ref=e280]: Automation
+          - generic [ref=e281]:
+            - button "Turn back" [ref=e287]
+            - heading "AI Content Engine" [level=3] [ref=e290]
+            - generic [ref=e291]:
+              - paragraph [ref=e292]: Tech Stack
+              - generic [ref=e293]:
+                - generic [ref=e294]: Runway
+                - generic [ref=e295]: Midjourney
+                - generic [ref=e296]: Pika
+                - generic [ref=e297]: LLM
+                - generic [ref=e298]: Workflow Automation
+            - paragraph [ref=e300]: Fast, consistent, brand-aligned AI content production.
+            - generic [ref=e301]: Ready to deploy
+        - generic [ref=e306] [cursor=pointer]:
+          - generic [ref=e307]:
+            - button "Turn card" [ref=e312]
+            - heading "Full-Stack Automation" [level=3] [ref=e315]
+            - paragraph [ref=e316]: LLM integration with application systems and end-to-end automated workflows.
+            - generic [ref=e317]:
+              - generic [ref=e318]: LLM
+              - generic [ref=e319]: Integration
+              - generic [ref=e320]: Automation
+          - generic [ref=e321]:
+            - button "Turn back" [ref=e326]
+            - heading "Full-Stack Automation" [level=3] [ref=e329]
+            - generic [ref=e330]:
+              - paragraph [ref=e331]: Tech Stack
+              - generic [ref=e332]:
+                - generic [ref=e333]: LangChain
+                - generic [ref=e334]: OpenAI
+                - generic [ref=e335]: n8n
+                - generic [ref=e336]: Zapier
+                - generic [ref=e337]: RAG
+                - generic [ref=e338]: Custom Agents
+            - paragraph [ref=e340]: Smart automation that connects your business systems with AI.
+            - generic [ref=e341]: Ready to deploy
+    - generic [ref=e347]:
+      - generic [ref=e348]:
+        - heading "CONTACT" [level=2] [ref=e349]
+        - paragraph [ref=e350]: Interested in collaborating? Contact us through the channels below.
+        - generic [ref=e351]:
+          - link "fadilbinmadisa@gmail.com" [ref=e352] [cursor=pointer]:
+            - /url: mailto:fadilbinmadisa@gmail.com
+          - link "081927157103" [ref=e356] [cursor=pointer]:
+            - /url: https://wa.me/081927157103?text=Halo%20Fadil%20Labs%2C%20saya%20tertarik%20dengan%20layanan%20Anda.
+      - generic [ref=e359]:
+        - heading "SOCIALS" [level=3] [ref=e360]
+        - generic [ref=e361]:
+          - link "GitHub" [ref=e362] [cursor=pointer]:
+            - /url: https://github.com/markonahlegends-create
+          - link "LinkedIn" [ref=e367] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/fadil-sob/
+          - link "Threads" [ref=e372] [cursor=pointer]:
+            - /url: https://www.threads.com/@nofiatiayu2026
+          - link "TikTok" [ref=e377] [cursor=pointer]:
+            - /url: https://www.tiktok.com/@nofiati.ayu
+    - generic [ref=e383]:
+      - generic [ref=e384]: FADIL LABS
+      - paragraph [ref=e385]: © 2026 Fadil Labs. All rights reserved.
