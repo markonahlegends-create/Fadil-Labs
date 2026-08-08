@@ -1,0 +1,202 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - main [ref=e3]:
+      - generic [ref=e4]:
+        - generic: EDUPILOT AI
+        - navigation [ref=e5]:
+          - generic [ref=e6]: EDUPILOT AI.
+          - generic [ref=e8]:
+            - link "Fitur Utama" [ref=e9] [cursor=pointer]:
+              - /url: "#fitur"
+            - link "Solusi Sekolah" [ref=e10] [cursor=pointer]:
+              - /url: \solutions
+            - link "Kurikulum Merdeka" [ref=e11] [cursor=pointer]:
+              - /url: \kurikulum-merdeka
+          - button "Masuk Dashboard" [ref=e13]
+        - generic [ref=e14]:
+          - generic [ref=e15]:
+            - generic [ref=e16]: AI Co-Pilot Kurikulum Merdeka
+            - heading "Revolusi Cara Mengajar." [level=1] [ref=e21]
+            - paragraph [ref=e22]: Beban Administrasi 5 Jam Selesai Dalam 5 Menit.
+          - generic [ref=e23]:
+            - generic:
+              - generic:
+                - generic:
+                  - img:
+                    - generic:
+                      - generic: ∑
+                      - generic: π
+                      - generic: ∫
+                      - generic: √
+          - generic [ref=e25]:
+            - heading "Otomatisasi Pendidikan" [level=3] [ref=e26]
+            - paragraph [ref=e27]: Platform kecerdasan buatan terintegrasi untuk Guru, Siswa, Sekolah, dan Orang Tua. Generasi RPP instan & koreksi OCR otomatis.
+            - generic [ref=e28]:
+              - generic [ref=e29]: 100% Standar Kemendikbud
+              - generic [ref=e34]: Local Ollama Support
+        - generic [ref=e39]:
+          - paragraph [ref=e41]:
+            - strong [ref=e42]: Siap hemat waktu mengajar?
+            - text: Coba generator Modul Ajar RPP dan fitur Auto-Grader OCR sekarang secara gratis.
+          - generic [ref=e43]:
+            - button "Mulai Pakai Gratis" [ref=e44]
+            - button "Jelajahi Dashboard" [ref=e48]
+      - generic [ref=e54]:
+        - generic [ref=e55]:
+          - heading "Program & Fitur Unggulan" [level=2] [ref=e56]
+          - paragraph [ref=e57]: Solusi lengkap untuk transformasi digital pendidikan Anda
+        - generic [ref=e58]:
+          - generic [ref=e59]:
+            - heading "Modul Ajar RPP" [level=3] [ref=e63]
+            - paragraph [ref=e64]: Generator RPP otomatis berbasis AI yang disesuaikan dengan Kurikulum Merdeka. Hemat waktu hingga 5 jam per minggu.
+            - link [ref=e65] [cursor=pointer]:
+              - /url: /features/modul-ajar
+              - button "Pelajari Selengkapnya" [ref=e66]
+          - generic [ref=e67]:
+            - heading "Auto-Grader OCR" [level=3] [ref=e72]
+            - paragraph [ref=e73]: Koreksi lembar jawaban siswa secara otomatis menggunakan teknologi OCR. Akurat, cepat, dan tanpa ribet.
+            - link [ref=e74] [cursor=pointer]:
+              - /url: /features/auto-grader
+              - button "Pelajari Selengkapnya" [ref=e75]
+          - generic [ref=e76]:
+            - heading "Bank Soal HOTS" [level=3] [ref=e80]
+            - paragraph [ref=e81]: Bank soal Higher Order Thinking Skills yang terus berkembang. Tingkatkan kemampuan berpasis kritis siswa.
+            - link [ref=e82] [cursor=pointer]:
+              - /url: /features/bank-soal
+              - button "Pelajari Selengkapnya" [ref=e83]
+      - generic [ref=e85]:
+        - generic [ref=e86]:
+          - generic [ref=e87]:
+            - generic [ref=e88]:
+              - generic [ref=e95]: EduPilot AI
+              - generic [ref=e96]: v1.0
+            - paragraph [ref=e97]: Platform Co-Pilot AI terdepan untuk efisiensi administrasi guru dan personalisasi belajar siswa berbasis Kurikulum Merdeka.
+            - generic [ref=e98]:
+              - link "Facebook" [ref=e99] [cursor=pointer]:
+                - /url: "#"
+              - link "Twitter" [ref=e102] [cursor=pointer]:
+                - /url: "#"
+              - link "Instagram" [ref=e106] [cursor=pointer]:
+                - /url: "#"
+              - link "YouTube" [ref=e110] [cursor=pointer]:
+                - /url: "#"
+              - link "LinkedIn" [ref=e113] [cursor=pointer]:
+                - /url: "#"
+          - generic [ref=e117]:
+            - heading "Program & Fitur" [level=3] [ref=e118]
+            - list [ref=e119]:
+              - listitem [ref=e120]:
+                - link "Modul Ajar RPP Generator" [ref=e121] [cursor=pointer]:
+                  - /url: /features/modul-ajar
+              - listitem [ref=e124]:
+                - link "Auto-Grader OCR" [ref=e125] [cursor=pointer]:
+                  - /url: /features/auto-grader
+              - listitem [ref=e129]:
+                - link "Bank Soal HOTS" [ref=e130] [cursor=pointer]:
+                  - /url: /features/bank-soal
+              - listitem [ref=e133]:
+                - link "Analytics Perkembangan Siswa" [ref=e134] [cursor=pointer]:
+                  - /url: /features/analytics
+          - generic [ref=e138]:
+            - heading "Portal Akses Multi-Role" [level=3] [ref=e139]
+            - list [ref=e140]:
+              - listitem [ref=e141]:
+                - button "Portal Guru" [ref=e142]
+              - listitem [ref=e148]:
+                - button "Portal Admin Sekolah" [ref=e149]
+              - listitem [ref=e155]:
+                - button "Portal Siswa" [ref=e156]
+              - listitem [ref=e160]:
+                - button "Portal Orang Tua" [ref=e161]
+          - generic [ref=e166]:
+            - heading "Pusat Bantuan & Kontak" [level=3] [ref=e167]
+            - list [ref=e168]:
+              - listitem [ref=e169]:
+                - link "Panduan Kurikulum Merdeka" [ref=e170] [cursor=pointer]:
+                  - /url: /kurikulum-merdeka
+              - listitem [ref=e173]:
+                - link "Dokumentasi API" [ref=e174] [cursor=pointer]:
+                  - /url: /docs
+              - listitem [ref=e178]:
+                - link "Syarat & Ketentuan" [ref=e179] [cursor=pointer]:
+                  - /url: /terms
+              - listitem [ref=e182]:
+                - link "Kebijakan Privasi" [ref=e183] [cursor=pointer]:
+                  - /url: /privacy
+              - listitem [ref=e187]:
+                - link "Hubungi Kami" [ref=e188] [cursor=pointer]:
+                  - /url: /contact
+        - generic [ref=e193]:
+          - paragraph [ref=e194]: © 2026 EduPilot AI. Hak Cipta Dilindungi Undang-Undang.
+          - generic [ref=e195]:
+            - generic [ref=e196]: Created with♥& AI by
+            - generic [ref=e197]: Fadil Web Developer AI
+    - contentinfo [ref=e204]:
+      - generic [ref=e205]:
+        - generic [ref=e206]:
+          - generic [ref=e207]:
+            - generic [ref=e208]:
+              - generic [ref=e215]: EduPilot AI
+              - generic [ref=e216]: v1.0
+            - paragraph [ref=e217]: Platform Co-Pilot AI terdepan untuk efisiensi administrasi guru dan personalisasi belajar siswa berbasis Kurikulum Merdeka.
+            - generic [ref=e218]:
+              - link "Facebook" [ref=e219] [cursor=pointer]:
+                - /url: "#"
+              - link "Twitter" [ref=e222] [cursor=pointer]:
+                - /url: "#"
+              - link "Instagram" [ref=e226] [cursor=pointer]:
+                - /url: "#"
+              - link "YouTube" [ref=e230] [cursor=pointer]:
+                - /url: "#"
+              - link "LinkedIn" [ref=e233] [cursor=pointer]:
+                - /url: "#"
+          - generic [ref=e237]:
+            - heading "Program & Fitur" [level=3] [ref=e238]
+            - list [ref=e239]:
+              - listitem [ref=e240]:
+                - link "Modul Ajar RPP Generator" [ref=e241] [cursor=pointer]:
+                  - /url: /features/modul-ajar
+              - listitem [ref=e244]:
+                - link "Auto-Grader OCR" [ref=e245] [cursor=pointer]:
+                  - /url: /features/auto-grader
+              - listitem [ref=e249]:
+                - link "Bank Soal HOTS" [ref=e250] [cursor=pointer]:
+                  - /url: /features/bank-soal
+              - listitem [ref=e253]:
+                - link "Analytics Perkembangan Siswa" [ref=e254] [cursor=pointer]:
+                  - /url: /features/analytics
+          - generic [ref=e258]:
+            - heading "Portal Akses Multi-Role" [level=3] [ref=e259]
+            - list [ref=e260]:
+              - listitem [ref=e261]:
+                - button "Portal Guru" [ref=e262]
+              - listitem [ref=e268]:
+                - button "Portal Admin Sekolah" [ref=e269]
+              - listitem [ref=e275]:
+                - button "Portal Siswa" [ref=e276]
+              - listitem [ref=e280]:
+                - button "Portal Orang Tua" [ref=e281]
+          - generic [ref=e286]:
+            - heading "Pusat Bantuan & Kontak" [level=3] [ref=e287]
+            - list [ref=e288]:
+              - listitem [ref=e289]:
+                - link "Panduan Kurikulum Merdeka" [ref=e290] [cursor=pointer]:
+                  - /url: /kurikulum-merdeka
+              - listitem [ref=e293]:
+                - link "Dokumentasi API" [ref=e294] [cursor=pointer]:
+                  - /url: /docs
+              - listitem [ref=e298]:
+                - link "Syarat & Ketentuan" [ref=e299] [cursor=pointer]:
+                  - /url: /terms
+              - listitem [ref=e302]:
+                - link "Kebijakan Privasi" [ref=e303] [cursor=pointer]:
+                  - /url: /privacy
+              - listitem [ref=e307]:
+                - link "Hubungi Kami" [ref=e308] [cursor=pointer]:
+                  - /url: /contact
+        - generic [ref=e313]:
+          - paragraph [ref=e314]: © 2026 EduPilot AI. Hak Cipta Dilindungi Undang-Undang.
+          - generic [ref=e315]:
+            - generic [ref=e316]: Created with♥& AI by
+            - generic [ref=e317]: Fadil Web Developer AI
+  - alert [ref=e324]

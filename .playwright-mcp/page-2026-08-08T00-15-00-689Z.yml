@@ -1,0 +1,173 @@
+- generic [ref=f3e3]:
+  - banner [ref=f3e4]:
+    - generic [ref=f3e5]:
+      - button "URBANSTORE.ID" [ref=f3e6] [cursor=pointer]
+      - textbox "Cari hoodie, jacket, atau streetwear..." [ref=f3e8]
+      - button "🛒 Keranjang" [ref=f3e9] [cursor=pointer]
+  - main [ref=f3e11]:
+    - generic [ref=f3e12]:
+      - generic:
+        - img "Banner"
+      - generic [ref=f3e13]: Flash Sale 2026
+      - heading "Elevate Your Streetwear Identity" [level=2] [ref=f3e14]
+      - paragraph [ref=f3e15]: Diskon spesial hingga 40% untuk koleksi urban fashion pilihan minggu ini.
+    - generic [ref=f3e16]:
+      - button "Semua" [ref=f3e17] [cursor=pointer]
+      - button "Hoodie" [ref=f3e18] [cursor=pointer]
+      - button "Jacket" [ref=f3e19] [cursor=pointer]
+      - button "T-Shirt" [ref=f3e20] [cursor=pointer]
+      - button "Pants" [ref=f3e21] [cursor=pointer]
+      - button "Accessories" [ref=f3e22] [cursor=pointer]
+    - generic [ref=f3e23]:
+      - button "Oversized Hoodie Black Hoodie Oversized Hoodie Black ⭐ 4.9 (120 terjual) Rp 299.000 + Keranjang" [ref=f3e24] [cursor=pointer]:
+        - generic [ref=f3e25]:
+          - img "Oversized Hoodie Black" [ref=f3e26]
+          - generic [ref=f3e27]: Hoodie
+        - generic [ref=f3e28]:
+          - generic [ref=f3e29]:
+            - heading "Oversized Hoodie Black" [level=3] [ref=f3e30]
+            - paragraph [ref=f3e31]: ⭐ 4.9 (120 terjual)
+          - generic [ref=f3e32]: Rp 299.000
+          - button "+ Keranjang" [ref=f3e34]
+      - button "Urban Street Jacket Jacket Urban Street Jacket ⭐ 4.8 (85 terjual) Rp 399.000 + Keranjang" [ref=f3e35] [cursor=pointer]:
+        - generic [ref=f3e36]:
+          - img "Urban Street Jacket" [ref=f3e37]
+          - generic [ref=f3e38]: Jacket
+        - generic [ref=f3e39]:
+          - generic [ref=f3e40]:
+            - heading "Urban Street Jacket" [level=3] [ref=f3e41]
+            - paragraph [ref=f3e42]: ⭐ 4.8 (85 terjual)
+          - generic [ref=f3e43]: Rp 399.000
+          - button "+ Keranjang" [ref=f3e45]
+      - button "Graphic Tee Statement T-Shirt Graphic Tee Statement ⭐ 5.0 (310 terjual) Rp 149.000 + Keranjang" [ref=f3e46] [cursor=pointer]:
+        - generic [ref=f3e47]:
+          - img "Graphic Tee Statement" [ref=f3e48]
+          - generic [ref=f3e49]: T-Shirt
+        - generic [ref=f3e50]:
+          - generic [ref=f3e51]:
+            - heading "Graphic Tee Statement" [level=3] [ref=f3e52]
+            - paragraph [ref=f3e53]: ⭐ 5.0 (310 terjual)
+          - generic [ref=f3e54]: Rp 149.000
+          - button "+ Keranjang" [ref=f3e56]
+      - button "Cargo Street Pants Pants Cargo Street Pants ⭐ 4.7 (95 terjual) Rp 349.000 + Keranjang" [ref=f3e57] [cursor=pointer]:
+        - generic [ref=f3e58]:
+          - img "Cargo Street Pants" [ref=f3e59]
+          - generic [ref=f3e60]: Pants
+        - generic [ref=f3e61]:
+          - generic [ref=f3e62]:
+            - heading "Cargo Street Pants" [level=3] [ref=f3e63]
+            - paragraph [ref=f3e64]: ⭐ 4.7 (95 terjual)
+          - generic [ref=f3e65]: Rp 349.000
+          - button "+ Keranjang" [ref=f3e67]
+      - button "Minimalist Hoodie Grey Hoodie Minimalist Hoodie Grey ⭐ 4.9 (210 terjual) Rp 289.000 + Keranjang" [ref=f3e68] [cursor=pointer]:
+        - generic [ref=f3e69]:
+          - img "Minimalist Hoodie Grey" [ref=f3e70]
+          - generic [ref=f3e71]: Hoodie
+        - generic [ref=f3e72]:
+          - generic [ref=f3e73]:
+            - heading "Minimalist Hoodie Grey" [level=3] [ref=f3e74]
+            - paragraph [ref=f3e75]: ⭐ 4.9 (210 terjual)
+          - generic [ref=f3e76]: Rp 289.000
+          - button "+ Keranjang" [ref=f3e78]
+      - button "Vintage Windbreaker Jacket Vintage Windbreaker ⭐ 4.9 (64 terjual) Rp 429.000 + Keranjang" [ref=f3e79] [cursor=pointer]:
+        - generic [ref=f3e80]:
+          - img "Vintage Windbreaker" [ref=f3e81]
+          - generic [ref=f3e82]: Jacket
+        - generic [ref=f3e83]:
+          - generic [ref=f3e84]:
+            - heading "Vintage Windbreaker" [level=3] [ref=f3e85]
+            - paragraph [ref=f3e86]: ⭐ 4.9 (64 terjual)
+          - generic [ref=f3e87]: Rp 429.000
+          - button "+ Keranjang" [ref=f3e89]
+      - button "Streetwear Cap Limited Accessories Streetwear Cap Limited ⭐ 5.0 (40 terjual) Rp 129.000 + Keranjang" [ref=f3e90] [cursor=pointer]:
+        - generic [ref=f3e91]:
+          - img "Streetwear Cap Limited" [ref=f3e92]
+          - generic [ref=f3e93]: Accessories
+        - generic [ref=f3e94]:
+          - generic [ref=f3e95]:
+            - heading "Streetwear Cap Limited" [level=3] [ref=f3e96]
+            - paragraph [ref=f3e97]: ⭐ 5.0 (40 terjual)
+          - generic [ref=f3e98]: Rp 129.000
+          - button "+ Keranjang" [ref=f3e100]
+  - contentinfo [ref=f3e101]:
+    - generic [ref=f3e102]:
+      - generic [ref=f3e103]:
+        - heading "Layanan Pelanggan" [level=4] [ref=f3e104]
+        - list [ref=f3e105]:
+          - listitem [ref=f3e106]:
+            - link "Bantuan" [ref=f3e107] [cursor=pointer]:
+              - /url: "#/help"
+          - listitem [ref=f3e108]:
+            - link "Metode Pembayaran" [ref=f3e109] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f3e110]:
+            - link "ShopeePay" [ref=f3e111] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f3e112]:
+            - link "Gratis Ongkir" [ref=f3e113] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f3e114]:
+            - link "Hubungi Kami" [ref=f3e115] [cursor=pointer]:
+              - /url: "#"
+      - generic [ref=f3e116]:
+        - heading "Jelajahi" [level=4] [ref=f3e117]
+        - list [ref=f3e118]:
+          - listitem [ref=f3e119]:
+            - link "Tentang Kami" [ref=f3e120] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f3e121]:
+            - link "Blog" [ref=f3e122] [cursor=pointer]:
+              - /url: "#/blog"
+          - listitem [ref=f3e123]:
+            - link "Seller Centre" [ref=f3e124] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f3e125]:
+            - link "Flash Sale" [ref=f3e126] [cursor=pointer]:
+              - /url: "#"
+      - generic [ref=f3e127]:
+        - heading "Pembayaran" [level=4] [ref=f3e128]
+        - generic [ref=f3e129]:
+          - img "visa" [ref=f3e130]
+          - img "mc" [ref=f3e131]
+          - img "bca" [ref=f3e132]
+          - img "bri" [ref=f3e133]
+        - heading "Pengiriman" [level=4] [ref=f3e134]
+        - generic [ref=f3e135]:
+          - img "jne" [ref=f3e136]
+          - img "gosend" [ref=f3e137]
+          - img "ninja" [ref=f3e138]
+      - generic [ref=f3e139]:
+        - heading "Ikuti Kami" [level=4] [ref=f3e140]
+        - list [ref=f3e141]:
+          - listitem [ref=f3e142]:
+            - link [ref=f3e143] [cursor=pointer]:
+              - /url: /social/facebook
+              - img "fb" [ref=f3e144]
+              - text: Facebook
+          - listitem [ref=f3e145]:
+            - link [ref=f3e146] [cursor=pointer]:
+              - /url: /social/instagram
+              - img "ig" [ref=f3e147]
+              - text: Instagram
+          - listitem [ref=f3e148]:
+            - link [ref=f3e149] [cursor=pointer]:
+              - /url: /social/twitter
+              - img "tw" [ref=f3e150]
+              - text: Twitter
+          - listitem [ref=f3e151]:
+            - link [ref=f3e152] [cursor=pointer]:
+              - /url: /social/linkedin
+              - img "li" [ref=f3e153]
+              - text: LinkedIn
+      - generic [ref=f3e154]:
+        - heading "Download Aplikasi" [level=4] [ref=f3e155]
+        - generic [ref=f3e156]:
+          - link "App Store":
+            - /url: /apps/app-store
+            - img "App Store"
+          - link "Google Play":
+            - /url: /apps/google-play
+            - img "Google Play"
+    - generic [ref=f3e158]:
+      - generic [ref=f3e159]: © URBANSTORE 2026. Hak Cipta Dilindungi
+      - generic [ref=f3e160]: "Negara: Indonesia • Thailand • Malaysia • Vietnam"

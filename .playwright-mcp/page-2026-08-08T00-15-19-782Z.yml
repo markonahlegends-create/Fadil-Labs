@@ -1,0 +1,314 @@
+- generic [active] [ref=f4e1]:
+  - main [ref=f4e2]:
+    - navigation [ref=f4e4]:
+      - link [ref=f4e5] [cursor=pointer]:
+        - /url: "#top"
+      - list [ref=f4e10]:
+        - listitem [ref=f4e11]:
+          - link "About" [ref=f4e12] [cursor=pointer]:
+            - /url: "#about"
+        - listitem [ref=f4e13]:
+          - link "Expertise" [ref=f4e14] [cursor=pointer]:
+            - /url: "#expertise"
+        - listitem [ref=f4e15]:
+          - link "Workflow" [ref=f4e16] [cursor=pointer]:
+            - /url: "#workflow"
+        - listitem [ref=f4e17]:
+          - link "Projects" [ref=f4e18] [cursor=pointer]:
+            - /url: "#projects"
+        - listitem [ref=f4e19]:
+          - link "Experience" [ref=f4e20] [cursor=pointer]:
+            - /url: "#experience"
+        - listitem [ref=f4e21]:
+          - link "Contact" [ref=f4e22] [cursor=pointer]:
+            - /url: "#contact"
+      - link "Hire Me" [ref=f4e23] [cursor=pointer]:
+        - /url: "#contact"
+    - generic [ref=f4e25]:
+      - generic [ref=f4e26]:
+        - generic [ref=f4e27]: AI-Powered Creative Studio
+        - heading "Fadil" [level=1] [ref=f4e31]
+        - paragraph [ref=f4e32]: AI Graphic Designer & AI Content Creator
+        - paragraph [ref=f4e33]: Creating high-impact visual content through the perfect combination of creativity, strategy, and Artificial Intelligence.
+        - generic [ref=f4e34]: Indonesia
+        - generic [ref=f4e38]:
+          - link "View My Work" [ref=f4e39] [cursor=pointer]:
+            - /url: "#projects"
+          - link "Get In Touch" [ref=f4e42] [cursor=pointer]:
+            - /url: "#contact"
+          - link "LinkedIn profile" [ref=f4e43] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/fadil-sob
+      - generic [ref=f4e47]:
+        - img "Portrait of Fadil" [ref=f4e50]
+        - generic [ref=f4e51]:
+          - paragraph [ref=f4e52]: 50+
+          - paragraph [ref=f4e53]: Projects Delivered
+    - generic [ref=f4e55]:
+      - generic [ref=f4e56]:
+        - text: About Me
+        - heading "Where Creativity Meets AI" [level=2] [ref=f4e57]
+      - generic [ref=f4e58]:
+        - paragraph [ref=f4e59]: I am an AI Graphic Designer and AI Content Creator specializing in visual branding, Web Design, AI-assisted design, and short-form content production.
+        - paragraph [ref=f4e60]: I combine human creativity with Artificial Intelligence to deliver professional, engaging, and high-performing visual content for businesses, brands, and digital platforms. With experience in graphic design, AI-generated visuals, social media marketing, and video production, I help transform ideas into compelling visual experiences.
+      - generic [ref=f4e61]:
+        - generic [ref=f4e62]:
+          - paragraph [ref=f4e63]: 50+
+          - paragraph [ref=f4e64]: Projects Delivered
+        - generic [ref=f4e65]:
+          - paragraph [ref=f4e66]: 6+
+          - paragraph [ref=f4e67]: AI Tools Mastered
+        - generic [ref=f4e68]:
+          - paragraph [ref=f4e69]: "5"
+          - paragraph [ref=f4e70]: Social Platforms
+        - generic [ref=f4e71]:
+          - paragraph [ref=f4e72]: 24h
+          - paragraph [ref=f4e73]: Fast Turnaround
+    - generic [ref=f4e75]:
+      - generic [ref=f4e76]:
+        - text: My Expertise
+        - heading "What I Do Best" [level=2] [ref=f4e77]
+        - paragraph [ref=f4e78]: A blend of design craft, AI tooling, and marketing strategy across three core disciplines.
+      - generic [ref=f4e79]:
+        - generic [ref=f4e80]:
+          - heading "AI Graphic Design" [level=3] [ref=f4e87]
+          - list [ref=f4e88]:
+            - listitem [ref=f4e89]: Advertising Design
+            - listitem [ref=f4e92]: Banner Design
+            - listitem [ref=f4e95]: Poster Design
+            - listitem [ref=f4e98]: Branding
+            - listitem [ref=f4e101]: Logo Design
+            - listitem [ref=f4e104]: Print Design
+            - listitem [ref=f4e107]: Marketing Materials
+            - listitem [ref=f4e110]: Product Promotion
+        - generic [ref=f4e113]:
+          - heading "AI Content Creation" [level=3] [ref=f4e120]
+          - list [ref=f4e121]:
+            - listitem [ref=f4e122]: TikTok Content
+            - listitem [ref=f4e125]: Instagram Reels
+            - listitem [ref=f4e128]: YouTube Shorts
+            - listitem [ref=f4e131]: Facebook Ads
+            - listitem [ref=f4e134]: AI Video Production
+            - listitem [ref=f4e137]: Storyboarding
+            - listitem [ref=f4e140]: Creative Copywriting
+            - listitem [ref=f4e143]: Prompt Engineering
+        - generic [ref=f4e146]:
+          - heading "Wes Design" [level=3] [ref=f4e151]
+          - list [ref=f4e152]:
+            - listitem [ref=f4e153]: Blog
+            - listitem [ref=f4e156]: Portofolio
+            - listitem [ref=f4e159]: Company Profile
+            - listitem [ref=f4e162]: News
+            - listitem [ref=f4e165]: Services
+    - generic [ref=f4e169]:
+      - generic [ref=f4e170]:
+        - text: My Toolkit
+        - heading "Tools & AI I Work With" [level=2] [ref=f4e171]
+        - paragraph [ref=f4e172]: Professional design software paired with cutting-edge AI models for image and video generation.
+      - generic [ref=f4e173]:
+        - generic [ref=f4e174]:
+          - heading "Design Software" [level=3] [ref=f4e181]
+          - generic [ref=f4e182]:
+            - generic [ref=f4e183]: Corel Draw
+            - generic [ref=f4e184]: Canva Pro
+            - generic [ref=f4e185]: CapCut
+        - generic [ref=f4e186]:
+          - heading "Artificial Intelligence" [level=3] [ref=f4e192]
+          - generic [ref=f4e193]:
+            - generic [ref=f4e194]: ChatGPT
+            - generic [ref=f4e195]: Google Flow
+            - generic [ref=f4e196]: Google Veo
+            - generic [ref=f4e197]: Gemini
+            - generic [ref=f4e198]: v0.app
+    - generic [ref=f4e200]:
+      - generic [ref=f4e201]:
+        - text: My AI Workflow
+        - heading "From Idea to Impact" [level=2] [ref=f4e202]
+        - paragraph [ref=f4e203]: A proven seven-step process that turns business goals into polished, high-performing visual content.
+      - list [ref=f4e204]:
+        - listitem [ref=f4e206]:
+          - generic [ref=f4e207]: "01"
+          - generic [ref=f4e208]:
+            - heading "Research" [level=3] [ref=f4e209]
+            - paragraph [ref=f4e210]: Understanding business goals and target audience.
+        - listitem [ref=f4e211]:
+          - generic [ref=f4e212]: "02"
+          - generic [ref=f4e213]:
+            - heading "Creative Strategy" [level=3] [ref=f4e214]
+            - paragraph [ref=f4e215]: Generating ideas using AI-assisted brainstorming.
+        - listitem [ref=f4e216]:
+          - generic [ref=f4e217]: "03"
+          - generic [ref=f4e218]:
+            - heading "Prompt Engineering" [level=3] [ref=f4e219]
+            - paragraph [ref=f4e220]: Creating optimized prompts for AI image and video generation.
+        - listitem [ref=f4e221]:
+          - generic [ref=f4e222]: "04"
+          - generic [ref=f4e223]:
+            - heading "AI Design" [level=3] [ref=f4e224]
+            - paragraph [ref=f4e225]: Generating concepts and visual konsep.
+        - listitem [ref=f4e226]:
+          - generic [ref=f4e227]: "05"
+          - generic [ref=f4e228]:
+            - heading "Video Production" [level=3] [ref=f4e229]
+            - paragraph [ref=f4e230]: Creating videos.
+        - listitem [ref=f4e231]:
+          - generic [ref=f4e232]: "06"
+          - generic [ref=f4e233]:
+            - heading "Optimization" [level=3] [ref=f4e234]
+            - paragraph [ref=f4e235]: Final editing, branding consistency, and quality control.
+    - generic [ref=f4e237]:
+      - generic [ref=f4e238]:
+        - text: Featured Projects
+        - heading "Selected Work" [level=2] [ref=f4e239]
+        - paragraph [ref=f4e240]: A snapshot of campaigns, branding systems, and AI-driven content I have delivered for brands and businesses.
+      - generic [ref=f4e241]:
+        - article [ref=f4e242]:
+          - generic [ref=f4e243]: "01"
+          - heading "AI Marketing Posters" [level=3] [ref=f4e249]
+          - paragraph [ref=f4e250]: Designed promotional posters for printing services, air conditioner services, home appliances, fashion products, and furniture.
+          - generic [ref=f4e251]:
+            - generic [ref=f4e252]: WhatsApp Status
+            - generic [ref=f4e253]: Instagram Posts
+            - generic [ref=f4e254]: Facebook Ads
+            - generic [ref=f4e255]: Posters
+        - article [ref=f4e256]:
+          - generic [ref=f4e257]: "02"
+          - heading "TikTok Affiliate Campaign" [level=3] [ref=f4e263]
+          - paragraph [ref=f4e264]: Created high-converting promotional content with AI-generated scripts, product storytelling, hook optimization, and call-to-action strategy.
+          - generic [ref=f4e265]:
+            - generic [ref=f4e266]: AI Scripts
+            - generic [ref=f4e267]: Hook Optimization
+            - generic [ref=f4e268]: Short-form Editing
+        - article [ref=f4e269]:
+          - generic [ref=f4e270]: "03"
+          - heading "AI Storyboard Design" [level=3] [ref=f4e275]
+          - paragraph [ref=f4e276]: Produced commercial storyboards including camera angles, scene descriptions, dialogue, lighting direction, and video timing.
+          - generic [ref=f4e277]:
+            - generic [ref=f4e278]: Camera Angles
+            - generic [ref=f4e279]: Scene Design
+            - generic [ref=f4e280]: Lighting
+            - generic [ref=f4e281]: Timing
+        - article [ref=f4e282]:
+          - generic [ref=f4e283]: "04"
+          - heading "Brand Identity" [level=3] [ref=f4e295]
+          - paragraph [ref=f4e296]: Designed branding assets including business cards, ID cards, banners, company profiles, flyers, and brochures.
+          - generic [ref=f4e297]:
+            - generic [ref=f4e298]: Business Cards
+            - generic [ref=f4e299]: Banners
+            - generic [ref=f4e300]: Company Profiles
+            - generic [ref=f4e301]: Flyers
+        - article [ref=f4e302]:
+          - generic [ref=f4e303]: "05"
+          - heading "Print Design" [level=3] [ref=f4e310]
+          - paragraph [ref=f4e311]: Professional print-ready designs including spanduk, invoices, receipts, delivery notes, posters, and certificates.
+          - generic [ref=f4e312]:
+            - generic [ref=f4e313]: Spanduk
+            - generic [ref=f4e314]: Invoices
+            - generic [ref=f4e315]: Posters
+            - generic [ref=f4e316]: Certificates
+        - article [ref=f4e317]:
+          - generic [ref=f4e318]: "06"
+          - heading "AI Social Media Campaign" [level=3] [ref=f4e327]
+          - paragraph [ref=f4e328]: Developed complete AI-assisted marketing campaigns from concept to final delivery across major platforms.
+          - generic [ref=f4e329]:
+            - generic [ref=f4e330]: Instagram
+            - generic [ref=f4e331]: TikTok
+            - generic [ref=f4e332]: Facebook
+            - generic [ref=f4e333]: YouTube Shorts
+            - generic [ref=f4e334]: LinkedIn
+    - generic [ref=f4e336]:
+      - generic [ref=f4e337]:
+        - text: Capabilities
+        - heading "Skills & Strengths" [level=2] [ref=f4e338]
+        - paragraph [ref=f4e339]: A full-stack creative skill set spanning design, AI generation, and marketing-driven storytelling.
+      - generic [ref=f4e340]:
+        - generic [ref=f4e341]: Graphic Design
+        - generic [ref=f4e342]: AI Graphic Design
+        - generic [ref=f4e343]: AI Image Generation
+        - generic [ref=f4e344]: AI Video Generation
+        - generic [ref=f4e345]: Creative Direction
+        - generic [ref=f4e346]: Visual Branding
+        - generic [ref=f4e347]: Motion Graphics
+        - generic [ref=f4e348]: Storyboarding
+        - generic [ref=f4e349]: Prompt Engineering
+        - generic [ref=f4e350]: Marketing Design
+        - generic [ref=f4e351]: Print Design
+        - generic [ref=f4e352]: Social Media Design
+        - generic [ref=f4e353]: Creative Copywriting
+        - generic [ref=f4e354]: Content Creation
+        - generic [ref=f4e355]: YouTube Shorts
+        - generic [ref=f4e356]: TikTok Content
+        - generic [ref=f4e357]: Instagram Reels
+        - generic [ref=f4e358]: Advertising Design
+      - generic [ref=f4e359]:
+        - heading "Why Hire Me?" [level=3] [ref=f4e360]
+        - paragraph [ref=f4e361]: I help businesses produce professional visual content faster by combining design expertise with Artificial Intelligence.
+        - list [ref=f4e362]:
+          - listitem [ref=f4e363]:
+            - generic [ref=f4e367]: Modern visual design
+          - listitem [ref=f4e368]:
+            - generic [ref=f4e372]: AI-enhanced workflow
+          - listitem [ref=f4e373]:
+            - generic [ref=f4e377]: Fast turnaround
+          - listitem [ref=f4e378]:
+            - generic [ref=f4e382]: Strong marketing understanding
+          - listitem [ref=f4e383]:
+            - generic [ref=f4e387]: High-quality branding
+          - listitem [ref=f4e388]:
+            - generic [ref=f4e392]: Creative storytelling
+          - listitem [ref=f4e393]:
+            - generic [ref=f4e397]: Adaptability across industries
+          - listitem [ref=f4e398]:
+            - generic [ref=f4e402]: Continuous learning of emerging AI technologies
+    - generic [ref=f4e404]:
+      - generic [ref=f4e405]:
+        - text: Professional Experience
+        - heading "My Journey" [level=2] [ref=f4e406]
+      - generic [ref=f4e407]:
+        - generic [ref=f4e413]:
+          - generic [ref=f4e414]:
+            - heading "Freelance AI Graphic Designer" [level=3] [ref=f4e415]
+            - generic [ref=f4e416]: 2024 – Present
+          - paragraph [ref=f4e417]: Designing marketing materials, branding assets, AI-generated visuals, and promotional campaigns for local businesses and online brands.
+        - generic [ref=f4e423]:
+          - generic [ref=f4e424]:
+            - heading "AI Content Creator" [level=3] [ref=f4e425]
+            - generic [ref=f4e426]: 2024 – Present
+          - paragraph [ref=f4e427]: Producing engaging short-form content for TikTok, Instagram, and YouTube using AI-assisted workflows.
+    - generic [ref=f4e431]:
+      - generic [ref=f4e432]: Available for freelance projects
+      - heading "Let's Create Something Remarkable" [level=2] [ref=f4e436]
+      - paragraph [ref=f4e437]: Have a project in mind? Reach out and let's turn your ideas into compelling, AI-powered visual experiences.
+      - generic [ref=f4e438]:
+        - link "Email Me" [ref=f4e439] [cursor=pointer]:
+          - /url: mailto:fadilbinmadisa@gmail.com
+        - link "Connect on LinkedIn" [ref=f4e443] [cursor=pointer]:
+          - /url: https://www.linkedin.com/in/fadil-sob
+      - generic [ref=f4e446]:
+        - link [ref=f4e447] [cursor=pointer]:
+          - /url: mailto:fadilbinmadisa@gmail.com
+          - generic [ref=f4e453]:
+            - paragraph [ref=f4e454]: Email
+            - paragraph [ref=f4e455]: fadilbinmadisa@gmail.com
+        - link [ref=f4e456] [cursor=pointer]:
+          - /url: tel:+6281927157103
+          - generic [ref=f4e461]:
+            - paragraph [ref=f4e462]: Phone
+            - paragraph [ref=f4e463]: +62 819 2715 7103
+        - generic [ref=f4e469]:
+          - paragraph [ref=f4e470]: Location
+          - paragraph [ref=f4e471]: Indonesia
+    - generic [ref=f4e472]:
+      - generic [ref=f4e473]:
+        - generic [ref=f4e474]: Fadil
+        - paragraph [ref=f4e479]: AI Graphic Designer & AI Content Creator
+        - generic [ref=f4e480]:
+          - link "Email" [ref=f4e481] [cursor=pointer]:
+            - /url: mailto:fadilbinmadisa@gmail.com
+          - link "LinkedIn" [ref=f4e485] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/fadil-sob
+      - paragraph [ref=f4e488]: © 2026 Fadil. All rights reserved.
+  - generic [ref=f4e489]:
+    - link "Built with" [ref=f4e490] [cursor=pointer]:
+      - /url: https://v0.app/chat/api/open/built-with-v0/b_iKFJS2eUbBS?ref=CA3QT1
+    - button "Close" [ref=f4e494] [cursor=pointer]
+    - generic [ref=f4e497]: v0

@@ -1,0 +1,399 @@
+- generic [active] [ref=f1e1]:
+  - navigation [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - link "🏘️ Iuran Warga Camelia" [ref=f1e4] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=f1e5]: 🏘️
+        - text: Iuran Warga Camelia
+      - generic [ref=f1e6]:
+        - link "Beranda" [ref=f1e7] [cursor=pointer]:
+          - /url: "#home"
+        - link "Tentang" [ref=f1e8] [cursor=pointer]:
+          - /url: "#about"
+        - link "Cek Iuran" [ref=f1e9] [cursor=pointer]:
+          - /url: "#cek-pembayaran"
+        - link "Info Warga" [ref=f1e10] [cursor=pointer]:
+          - /url: "#info-warga"
+        - link "Laporan" [ref=f1e11] [cursor=pointer]:
+          - /url: "#laporan"
+        - link "Pengumuman" [ref=f1e12] [cursor=pointer]:
+          - /url: "#pengumuman"
+        - link "Kontak" [ref=f1e13] [cursor=pointer]:
+          - /url: "#kontak"
+        - link "Login" [ref=f1e14] [cursor=pointer]:
+          - /url: "#login"
+        - link "Daftar" [ref=f1e15] [cursor=pointer]:
+          - /url: "#register"
+  - generic [ref=f1e17]:
+    - generic [ref=f1e18]:
+      - heading "Kelola Iuran Warga Lebih Mudah & Transparan" [level=1] [ref=f1e19]
+      - paragraph [ref=f1e20]: Sistem informasi iuran warga Perumahan Camelia yang modern, transparan, dan mudah digunakan. Pantau pembayaran, cek status iuran, dan dapatkan informasi terbaru seputar lingkungan perumahan.
+      - generic [ref=f1e21]:
+        - link "Cek Status Iuran" [ref=f1e22] [cursor=pointer]:
+          - /url: "#cek-pembayaran"
+        - link "Pelajari Lebih Lanjut" [ref=f1e23] [cursor=pointer]:
+          - /url: "#about"
+    - generic [ref=f1e24]:
+      - generic [ref=f1e25]:
+        - generic [ref=f1e26]: 👥
+        - generic [ref=f1e27]: "10"
+        - text: Total Warga
+      - generic [ref=f1e28]:
+        - generic [ref=f1e29]: 💰
+        - generic [ref=f1e30]: Rp 2.350.000
+        - text: Total Terkumpul
+      - generic [ref=f1e31]:
+        - generic [ref=f1e32]: ✅
+        - generic [ref=f1e33]: "47"
+        - text: Pembayaran Lunas
+      - generic [ref=f1e34]:
+        - generic [ref=f1e35]: 📊
+        - generic [ref=f1e36]: "0"
+        - text: Lunas Bulan Ini
+  - generic [ref=f1e41]:
+    - generic [ref=f1e42]:
+      - heading "Tentang Iuran Warga Camelia" [level=2] [ref=f1e43]
+      - paragraph [ref=f1e44]: Sistem informasi iuran warga yang transparan dan profesional untuk kenyamanan bersama
+    - generic [ref=f1e45]:
+      - generic [ref=f1e46]: 🏘️
+      - generic [ref=f1e48]:
+        - heading "Mengapa Iuran Warga Camelia?" [level=3] [ref=f1e49]
+        - paragraph [ref=f1e50]: Iuran Warga Camelia adalah sistem pengelolaan iuran warga Perumahan Camelia yang dirancang untuk memudahkan proses pembayaran, pencatatan, dan monitoring iuran warga secara transparan dan akuntabel.
+        - paragraph [ref=f1e51]: Dengan sistem ini, setiap warga dapat dengan mudah mengecek status pembayaran, melihat riwayat transaksi, dan mendapatkan informasi terbaru seputar kegiatan perumahan.
+        - generic [ref=f1e52]:
+          - generic [ref=f1e53]:
+            - generic [ref=f1e54]: ✓
+            - text: Transparan & Akuntabel
+          - generic [ref=f1e55]:
+            - generic [ref=f1e56]: ✓
+            - text: Mudah Digunakan
+          - generic [ref=f1e57]:
+            - generic [ref=f1e58]: ✓
+            - text: Notifikasi Otomatis
+          - generic [ref=f1e59]:
+            - generic [ref=f1e60]: ✓
+            - text: Laporan Real-time
+          - generic [ref=f1e61]:
+            - generic [ref=f1e62]: ✓
+            - text: Aman & Terpercaya
+          - generic [ref=f1e63]:
+            - generic [ref=f1e64]: ✓
+            - text: 24/7 Akses Online
+  - generic [ref=f1e66]:
+    - generic [ref=f1e67]:
+      - heading "Cek Status Iuran" [level=2] [ref=f1e68]
+      - paragraph [ref=f1e69]: Masukkan nomor rumah Anda untuk mengecek status pembayaran iuran
+    - generic [ref=f1e70]:
+      - heading "🔍 Cek Pembayaran Iuran" [level=3] [ref=f1e71]
+      - paragraph [ref=f1e72]: Masukkan nomor rumah untuk melihat detail pembayaran iuran Anda
+      - generic [ref=f1e73]:
+        - 'textbox "Masukkan Nomor Rumah (contoh: A1)" [ref=f1e74]'
+        - button "Cek Sekarang" [ref=f1e75] [cursor=pointer]
+  - generic [ref=f1e77]:
+    - generic [ref=f1e78]:
+      - heading "Info Warga" [level=2] [ref=f1e79]
+      - paragraph [ref=f1e80]: Data warga Perumahan Camelia dan status pembayaran iuran terkini
+    - table [ref=f1e82]:
+      - rowgroup [ref=f1e83]:
+        - row [ref=f1e84]:
+          - columnheader "No. Rumah" [ref=f1e85]
+          - columnheader "Nama" [ref=f1e86]
+          - columnheader "Blok" [ref=f1e87]
+          - columnheader "Total Bayar" [ref=f1e88]
+          - columnheader "Status" [ref=f1e89]
+          - columnheader "Pembayaran Terakhir" [ref=f1e90]
+      - rowgroup [ref=f1e91]:
+        - row [ref=f1e92]:
+          - cell [ref=f1e93]:
+            - strong [ref=f1e94]: A1
+          - cell "Ahmad Fauzi" [ref=f1e95]
+          - cell "Blok A" [ref=f1e96]
+          - cell "Rp 250.000" [ref=f1e97]
+          - cell "✗ Belum Bayar" [ref=f1e98]
+          - cell "6/2025" [ref=f1e100]
+        - row [ref=f1e101]:
+          - cell [ref=f1e102]:
+            - strong [ref=f1e103]: A2
+          - cell "Siti Nurhaliza" [ref=f1e104]
+          - cell "Blok A" [ref=f1e105]
+          - cell "Rp 300.000" [ref=f1e106]
+          - cell "✗ Belum Bayar" [ref=f1e107]
+          - cell "6/2025" [ref=f1e109]
+        - row [ref=f1e110]:
+          - cell [ref=f1e111]:
+            - strong [ref=f1e112]: B1
+          - cell "Budi Santoso" [ref=f1e113]
+          - cell "Blok B" [ref=f1e114]
+          - cell "Rp 250.000" [ref=f1e115]
+          - cell "✗ Belum Bayar" [ref=f1e116]
+          - cell "6/2025" [ref=f1e118]
+        - row [ref=f1e119]:
+          - cell [ref=f1e120]:
+            - strong [ref=f1e121]: B2
+          - cell "Dewi Lestari" [ref=f1e122]
+          - cell "Blok B" [ref=f1e123]
+          - cell "Rp 200.000" [ref=f1e124]
+          - cell "✗ Belum Bayar" [ref=f1e125]
+          - cell "6/2025" [ref=f1e127]
+        - row [ref=f1e128]:
+          - cell [ref=f1e129]:
+            - strong [ref=f1e130]: C1
+          - cell "Eko Prasetyo" [ref=f1e131]
+          - cell "Blok C" [ref=f1e132]
+          - cell "Rp 250.000" [ref=f1e133]
+          - cell "✗ Belum Bayar" [ref=f1e134]
+          - cell "5/2025" [ref=f1e136]
+        - row [ref=f1e137]:
+          - cell [ref=f1e138]:
+            - strong [ref=f1e139]: C2
+          - cell "Fitri Handayani" [ref=f1e140]
+          - cell "Blok C" [ref=f1e141]
+          - cell "Rp 300.000" [ref=f1e142]
+          - cell "✗ Belum Bayar" [ref=f1e143]
+          - cell "6/2025" [ref=f1e145]
+        - row [ref=f1e146]:
+          - cell [ref=f1e147]:
+            - strong [ref=f1e148]: D1
+          - cell "Gunawan Wibowo" [ref=f1e149]
+          - cell "Blok D" [ref=f1e150]
+          - cell "Rp 100.000" [ref=f1e151]
+          - cell "✗ Belum Bayar" [ref=f1e152]
+          - cell "5/2025" [ref=f1e154]
+        - row [ref=f1e155]:
+          - cell [ref=f1e156]:
+            - strong [ref=f1e157]: D2
+          - cell "Hana Safitri" [ref=f1e158]
+          - cell "Blok D" [ref=f1e159]
+          - cell "Rp 250.000" [ref=f1e160]
+          - cell "✗ Belum Bayar" [ref=f1e161]
+          - cell "6/2025" [ref=f1e163]
+        - row [ref=f1e164]:
+          - cell [ref=f1e165]:
+            - strong [ref=f1e166]: E1
+          - cell "Irfan Hakim" [ref=f1e167]
+          - cell "Blok E" [ref=f1e168]
+          - cell "Rp 250.000" [ref=f1e169]
+          - cell "✗ Belum Bayar" [ref=f1e170]
+          - cell "5/2025" [ref=f1e172]
+        - row [ref=f1e173]:
+          - cell [ref=f1e174]:
+            - strong [ref=f1e175]: E2
+          - cell "Juli Andriani" [ref=f1e176]
+          - cell "Blok E" [ref=f1e177]
+          - cell "Rp 200.000" [ref=f1e178]
+          - cell "✗ Belum Bayar" [ref=f1e179]
+          - cell "6/2025" [ref=f1e181]
+  - generic [ref=f1e183]:
+    - generic [ref=f1e184]:
+      - heading "Laporan Keuangan" [level=2] [ref=f1e185]
+      - paragraph [ref=f1e186]: Rekapitulasi keuangan iuran warga secara transparan
+    - generic [ref=f1e187]:
+      - generic [ref=f1e188]:
+        - generic [ref=f1e189]: 📈
+        - generic [ref=f1e190]: Rp 2.350.000
+        - text: Total Pemasukan
+      - generic [ref=f1e191]:
+        - generic [ref=f1e192]: 📉
+        - generic [ref=f1e193]: Rp 0
+        - text: Total Pengeluaran
+      - generic [ref=f1e194]:
+        - generic [ref=f1e195]: 💰
+        - generic [ref=f1e196]: Rp 2.350.000
+        - text: Saldo Akhir
+    - table [ref=f1e198]:
+      - rowgroup [ref=f1e199]:
+        - row [ref=f1e200]:
+          - columnheader "Bulan" [ref=f1e201]
+          - columnheader "Tahun" [ref=f1e202]
+          - columnheader "Total Warga" [ref=f1e203]
+          - columnheader "Lunas" [ref=f1e204]
+          - columnheader "Tunggakan" [ref=f1e205]
+          - columnheader "Pemasukan" [ref=f1e206]
+      - rowgroup [ref=f1e207]:
+        - row [ref=f1e208]:
+          - cell "Juni" [ref=f1e209]
+          - cell "2025" [ref=f1e210]
+          - cell "10" [ref=f1e211]
+          - cell "7" [ref=f1e212]
+          - cell "3" [ref=f1e213]
+          - cell "Rp 350.000" [ref=f1e214]
+        - row [ref=f1e215]:
+          - cell "Mei" [ref=f1e216]
+          - cell "2025" [ref=f1e217]
+          - cell "10" [ref=f1e218]
+          - cell "7" [ref=f1e219]
+          - cell "3" [ref=f1e220]
+          - cell "Rp 350.000" [ref=f1e221]
+        - row [ref=f1e222]:
+          - cell "April" [ref=f1e223]
+          - cell "2025" [ref=f1e224]
+          - cell "10" [ref=f1e225]
+          - cell "9" [ref=f1e226]
+          - cell "1" [ref=f1e227]
+          - cell "Rp 450.000" [ref=f1e228]
+        - row [ref=f1e229]:
+          - cell "Maret" [ref=f1e230]
+          - cell "2025" [ref=f1e231]
+          - cell "10" [ref=f1e232]
+          - cell "9" [ref=f1e233]
+          - cell "1" [ref=f1e234]
+          - cell "Rp 450.000" [ref=f1e235]
+        - row [ref=f1e236]:
+          - cell "Februari" [ref=f1e237]
+          - cell "2025" [ref=f1e238]
+          - cell "10" [ref=f1e239]
+          - cell "8" [ref=f1e240]
+          - cell "2" [ref=f1e241]
+          - cell "Rp 400.000" [ref=f1e242]
+        - row [ref=f1e243]:
+          - cell "Januari" [ref=f1e244]
+          - cell "2025" [ref=f1e245]
+          - cell "10" [ref=f1e246]
+          - cell "7" [ref=f1e247]
+          - cell "3" [ref=f1e248]
+          - cell "Rp 350.000" [ref=f1e249]
+  - generic [ref=f1e251]:
+    - generic [ref=f1e252]:
+      - heading "Pengumuman & Berita" [level=2] [ref=f1e253]
+      - paragraph [ref=f1e254]: Informasi terbaru seputar kegiatan dan perkembangan Perumahan Camelia
+    - generic [ref=f1e255]:
+      - generic [ref=f1e256]:
+        - generic [ref=f1e257]: 📅 5 Maret 2025 📌 Pinned
+        - generic [ref=f1e258]: Pengingat
+        - heading "Pengingat Pembayaran Iuran Bulan Maret" [level=4] [ref=f1e259]
+        - paragraph [ref=f1e260]: "Kami ingatkan kepada seluruh warga untuk membayar iuran bulan Maret 2025. Pembayaran dapat dilakukan melalui: 1. Transfer ke rekening: Bank BCA 12345..."
+        - paragraph [ref=f1e261]: "Oleh: Bendahara"
+      - generic [ref=f1e262]:
+        - generic [ref=f1e263]: 📅 1 Maret 2025 📌 Pinned
+        - generic [ref=f1e264]: Kegiatan
+        - heading "Rapat Warga Bulanan" [level=4] [ref=f1e265]
+        - paragraph [ref=f1e266]: "Diberitahukan kepada seluruh warga Perumahan Camelia bahwa akan diadakan rapat warga bulanan pada: Hari/Tanggal: Sabtu, 15 Maret 2025 Waktu: Pukul 19..."
+        - paragraph [ref=f1e267]: "Oleh: Ketua RW"
+      - generic [ref=f1e268]:
+        - generic [ref=f1e269]: 📅 30 Maret 2025
+        - generic [ref=f1e270]: Ucapan
+        - heading "Selamat Hari Raya Idul Fitri" [level=4] [ref=f1e271]
+        - paragraph [ref=f1e272]: Keluarga besar Perumahan Camelia mengucapkan Selamat Hari Raya Idul Fitri 1446 H, Mohon Maaf Lahir dan Batin. Semoga kita semua dipertemukan kembali d...
+        - paragraph [ref=f1e273]: "Oleh: Ketua RW"
+      - generic [ref=f1e274]:
+        - generic [ref=f1e275]: 📅 10 Maret 2025
+        - generic [ref=f1e276]: Kegiatan
+        - heading "Kerja Bakti Lingkungan" [level=4] [ref=f1e277]
+        - paragraph [ref=f1e278]: "Akan diadakan kerja bakti lingkungan pada: Hari/Tanggal: Minggu, 23 Maret 2025 Waktu: Pukul 06.00 - 10.00 WIB Titik Kumpul: Pos Satpam Mohon membawa..."
+        - paragraph [ref=f1e279]: "Oleh: Ketua RT"
+      - generic [ref=f1e280]:
+        - generic [ref=f1e281]: 📅 25 Februari 2025
+        - generic [ref=f1e282]: Informasi
+        - heading "Perubahan Jadwal Pembayaran Iuran" [level=4] [ref=f1e283]
+        - paragraph [ref=f1e284]: Sehubungan dengan libur nasional, jadwal pembayaran iuran untuk bulan ini diperpanjang hingga tanggal 15. Mohon dimaklumi dan tetap bayar tepat waktu.
+        - paragraph [ref=f1e285]: "Oleh: Bendahara"
+  - generic [ref=f1e287]:
+    - generic [ref=f1e288]:
+      - heading "Cara Pembayaran" [level=2] [ref=f1e289]
+      - paragraph [ref=f1e290]: Bayar iuran dengan mudah melalui beberapa cara berikut
+    - generic [ref=f1e291]:
+      - generic [ref=f1e292]:
+        - generic [ref=f1e293]: "1"
+        - heading "Transfer Bank" [level=4] [ref=f1e294]
+        - paragraph [ref=f1e295]:
+          - text: "Transfer ke rekening:"
+          - strong [ref=f1e296]: Bank BCA
+          - text: 1234567890a.n. Pengurus RW
+      - generic [ref=f1e297]:
+        - generic [ref=f1e298]: "2"
+        - heading "E-Wallet" [level=4] [ref=f1e299]
+        - paragraph [ref=f1e300]: Bayar melalui:GoPay, OVO, Dana, atau ShopeePayke nomor 0812-3456-7890
+      - generic [ref=f1e301]:
+        - generic [ref=f1e302]: "3"
+        - heading "Pembayaran Langsung" [level=4] [ref=f1e303]
+        - paragraph [ref=f1e304]: Bayar langsung ke:Bendahara RWSetiap hari Minggu pukul 09.00-12.00
+  - generic [ref=f1e306]:
+    - generic [ref=f1e307]:
+      - heading "Kontak & Lokasi" [level=2] [ref=f1e308]
+      - paragraph [ref=f1e309]: Hubungi kami untuk informasi lebih lanjut
+    - generic [ref=f1e310]:
+      - generic [ref=f1e311]:
+        - heading "Hubungi Kami" [level=3] [ref=f1e312]
+        - paragraph [ref=f1e313]: Jika Anda memiliki pertanyaan atau membutuhkan bantuan, jangan ragu untuk menghubungi kami.
+        - generic [ref=f1e314]:
+          - generic [ref=f1e315]:
+            - generic [ref=f1e316]: 📍
+            - generic [ref=f1e317]:
+              - heading "Alamat" [level=5] [ref=f1e318]
+              - paragraph [ref=f1e319]: Jl. Camelia No. 1, Kelurahan SukamajuKota Bandung, Jawa Barat 40123
+          - generic [ref=f1e320]:
+            - generic [ref=f1e321]: 📞
+            - generic [ref=f1e322]:
+              - heading "Telepon" [level=5] [ref=f1e323]
+              - paragraph [ref=f1e324]: 0812-3456-7890 (Ketua RW)0812-3456-7891 (Bendahara)
+          - generic [ref=f1e325]:
+            - generic [ref=f1e326]: ✉️
+            - generic [ref=f1e327]:
+              - heading "Email" [level=5] [ref=f1e328]
+              - paragraph [ref=f1e329]: iuran@camelia.cominfo@camelia.com
+          - generic [ref=f1e330]:
+            - generic [ref=f1e331]: 🕐
+            - generic [ref=f1e332]:
+              - heading "Jam Operasional" [level=5] [ref=f1e333]
+              - paragraph [ref=f1e334]: "Senin - Jumat: 08.00 - 16.00Sabtu: 08.00 - 12.00"
+      - iframe [ref=f1e336]
+  - contentinfo [ref=f1e337]:
+    - generic [ref=f1e338]:
+      - generic [ref=f1e339]:
+        - generic [ref=f1e340]:
+          - heading "🏘️ Iuran Warga Camelia" [level=3] [ref=f1e341]
+          - paragraph [ref=f1e342]: Sistem informasi iuran warga yang transparan, modern, dan profesional. Memudahkan pengelolaan iuran warga Perumahan Camelia.
+          - generic [ref=f1e343]:
+            - link "Facebook" [ref=f1e344] [cursor=pointer]:
+              - /url: "#"
+              - text: 📘
+            - link "Instagram" [ref=f1e345] [cursor=pointer]:
+              - /url: "#"
+              - text: 📷
+            - link "WhatsApp" [ref=f1e346] [cursor=pointer]:
+              - /url: "#"
+              - text: 💬
+            - link "YouTube" [ref=f1e347] [cursor=pointer]:
+              - /url: "#"
+              - text: ▶️
+        - generic [ref=f1e348]:
+          - heading "Navigasi" [level=4] [ref=f1e349]
+          - link "Beranda" [ref=f1e350] [cursor=pointer]:
+            - /url: "#home"
+          - link "Tentang" [ref=f1e351] [cursor=pointer]:
+            - /url: "#about"
+          - link "Cek Iuran" [ref=f1e352] [cursor=pointer]:
+            - /url: "#cek-pembayaran"
+          - link "Info Warga" [ref=f1e353] [cursor=pointer]:
+            - /url: "#info-warga"
+          - link "Laporan" [ref=f1e354] [cursor=pointer]:
+            - /url: "#laporan"
+          - link "Pengumuman" [ref=f1e355] [cursor=pointer]:
+            - /url: "#pengumuman"
+        - generic [ref=f1e356]:
+          - heading "Layanan" [level=4] [ref=f1e357]
+          - link "Cek Pembayaran" [ref=f1e358] [cursor=pointer]:
+            - /url: "#cek-pembayaran"
+          - link "Cara Bayar" [ref=f1e359] [cursor=pointer]:
+            - /url: "#cara-bayar"
+          - link "Login Warga" [ref=f1e360] [cursor=pointer]:
+            - /url: "#login"
+          - link "Daftar Akun" [ref=f1e361] [cursor=pointer]:
+            - /url: "#register"
+          - link "Panel Admin" [ref=f1e362] [cursor=pointer]:
+            - /url: admin.html
+        - generic [ref=f1e363]:
+          - heading "Kontak" [level=4] [ref=f1e364]
+          - link "0812-3456-7890" [ref=f1e365] [cursor=pointer]:
+            - /url: tel:081234567890
+          - link "iuran@camelia.com" [ref=f1e366] [cursor=pointer]:
+            - /url: mailto:iuran@camelia.com
+          - link "Lokasi" [ref=f1e367] [cursor=pointer]:
+            - /url: "#kontak"
+          - link "Jam Operasional" [ref=f1e368] [cursor=pointer]:
+            - /url: "#kontak"
+      - paragraph [ref=f1e370]:
+        - text: © 2026 Iuran Warga Camelia. All rights reserved. Developer
+        - link "Fadil Advertising" [ref=f1e371] [cursor=pointer]:
+          - /url: https://wa.me/6281927157103
+        - text: .

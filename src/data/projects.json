@@ -1,46 +1,46 @@
 [
   {
     "id": 1,
-    "name": "Nexa Commerce Platform",
-    "category": "E-Commerce",
+    "name": "EduPilot AI Dashboard",
+    "category": "AI / Education",
     "year": "2024",
-    "tagline": "Headless commerce architecture dengan Next.js dan integrasi multi-payment gateway.",
+    "tagline": "Dashboard analytics real-time untuk guru dengan predictive AI model dan visualisasi data pembelajaran.",
     "metric": "99/100 PageSpeed",
-    "impact": "+40% Conversion",
-    "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=80",
-    "vercelUrl": "https://nexa-commerce.vercel.app"
+    "impact": "3x Faster Decision",
+    "image": "/projects/edupilot-ai-dashboard.png",
+    "vercelUrl": "https://edupilot-ai-dashboard.vercel.app"
   },
   {
     "id": 2,
-    "name": "Aura AI Dashboard",
-    "category": "AI / Analytics",
+    "name": "Iuran Warga Camelia",
+    "category": "Community / SaaS",
     "year": "2024",
-    "tagline": "Dashboard analytics real-time dengan predictive AI model dan visualisasi data.",
-    "metric": "+140% Conversion",
-    "impact": "3x Faster Decision",
-    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80",
-    "vercelUrl": "https://aura-ai-dashboard.vercel.app"
+    "tagline": "Sistem informasi iuran warga untuk pengelolaan keuangan komunitas yang transparan dan efisien.",
+    "metric": "Automated Billing",
+    "impact": "-80% Admin Time",
+    "image": "/projects/iuranwargacamelia.png",
+    "vercelUrl": "https://iuranwargacamelia.vercel.app"
   },
   {
     "id": 3,
-    "name": "Flux Automation Hub",
-    "category": "Automation",
-    "year": "2023",
-    "tagline": "Sistem otomatisasi workflow untuk operasional bisnis skala enterprise.",
-    "metric": "-65% Manual Work",
-    "impact": "$2.4M Saved / Year",
-    "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&q=80",
-    "vercelUrl": "https://flux-automation-hub.vercel.app"
+    "name": "Agen Landing Page",
+    "category": "Marketing / Web",
+    "year": "2024",
+    "tagline": "Landing page konversi tinggi untuk agen properti dengan animasi modern dan performa optimal.",
+    "metric": "+45% Conversion",
+    "impact": "2s Load Time",
+    "image": "/projects/agen-landing-page.png",
+    "vercelUrl": "https://agen-landing-page.vercel.app"
   },
   {
     "id": 4,
-    "name": "Prism Studio CMS",
-    "category": "SaaS / CMS",
-    "year": "2023",
-    "tagline": "Headless CMS dengan editor visual generasi berikutnya untuk tim kreatif.",
-    "metric": "3x Faster Deploy",
-    "impact": "80% Time Saved",
-    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
-    "vercelUrl": "https://prism-studio-cms.vercel.app"
+    "name": "Portofolio Fadil",
+    "category": "Portfolio / Creative",
+    "year": "2024",
+    "tagline": "Portofolio kreatif untuk AI Graphic Designer & Content Creator dengan tampilan interaktif.",
+    "metric": "Awwwards Honorable",
+    "impact": "10k+ Views",
+    "image": "/projects/portofolio-fadil.png",
+    "vercelUrl": "https://portofolio-fadil.vercel.app"
   }
 ]
