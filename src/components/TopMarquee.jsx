@@ -1,34 +1,38 @@
-import { useEffect, useRef, useState, useMemo } from 'react'
+import { useEffect, useRef, useMemo } from 'react'
 import { gsap } from 'gsap'
-import { fetchGitHubRepos } from '../hooks/useGitHubRepos'
+import { useGitHubRepos } from '../hooks/useGitHubRepos'
 import { useTranslation } from '../contexts/LanguageContext'
+import projectsData from '../data/projects.json'
+
+// Shown when the GitHub API is unreachable or rate-limited so the
+// marquee never renders empty.
+const FALLBACK_REPOS = projectsData.map((project) => ({
+  name: project.name,
+  html_url: project.vercelUrl || 'https://github.com/markonahlegends-create',
+}))
 
 export default function TopMarquee() {
   const marqueeRef = useRef(null)
   const contentRef = useRef(null)
-  const [repos, setRepos] = useState([])
-  const [loading, setLoading] = useState(true)
+  const { repos, loading } = useGitHubRepos()
   const { t } = useTranslation()
 
-  useEffect(() => {
-    fetchGitHubRepos().then((data) => {
-      setRepos(data)
-      setLoading(false)
-    })
-  }, [])
+  const sourceItems = repos.length > 0 ? repos : FALLBACK_REPOS
 
-  const repeatedRepos = useMemo(() => {
-    const list = repos.length > 0 ? repos : []
-    return [...list, ...list, ...list, ...list]
-  }, [repos])
+  const repeatedRepos = useMemo(
+    () => [...sourceItems, ...sourceItems, ...sourceItems, ...sourceItems],
+    [sourceItems]
+  )
 
   useEffect(() => {
     const ctx = gsap.context(() => {
       const marquee = marqueeRef.current
       const content = contentRef.current
-      if (!marquee || !content) return
+      if (!marquee || !content) return undefined
 
       const width = content.offsetWidth
+      if (width === 0) return undefined
+
       gsap.set(content, { x: 0 })
       const tween = gsap.to(content, {
         x: -width,
@@ -50,7 +54,7 @@ export default function TopMarquee() {
     })
 
     return () => ctx.revert()
-  }, [repos])
+  }, [sourceItems])
 
   return (
     <div ref={marqueeRef} className="w-full bg-rust overflow-hidden cursor-pointer">
@@ -68,7 +72,7 @@ export default function TopMarquee() {
               ))
             : repeatedRepos.map((repo, i) => (
                 <a
-                  key={i}
+                  key={`${repo.name}-${i}`}
                   href={repo.html_url}
                   target="_blank"
                   rel="noreferrer"
