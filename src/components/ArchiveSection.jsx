@@ -1,18 +1,9 @@
-import { useEffect, useState } from 'react'
-import { fetchGitHubRepos } from '../hooks/useGitHubRepos'
+import { useGitHubRepos } from '../hooks/useGitHubRepos'
 import { useTranslation } from '../contexts/LanguageContext'
 
 export default function ArchiveSection() {
-  const [repos, setRepos] = useState([])
-  const [loading, setLoading] = useState(true)
+  const { repos, loading } = useGitHubRepos()
   const { t } = useTranslation()
-
-  useEffect(() => {
-    fetchGitHubRepos().then((data) => {
-      setRepos(data)
-      setLoading(false)
-    })
-  }, [])
 
   const sorted = [...repos].sort((a, b) => new Date(b.updated_at) - new Date(a.updated_at))
 

@@ -42,8 +42,11 @@ export const translations = {
       techStack: 'Tech Stack'
     },
     projects: {
-      title: 'SELECTED WORKS',
-      subtitle: 'A collection of chosen projects that have been completed.'
+      title: 'ALL WORKS',
+      subtitle: 'Every public project on GitHub, plus selected client work.',
+      live: 'Live Demo',
+      code: 'Code',
+      viewAll: 'View all on GitHub'
     },
     contact: {
       title: 'CONTACT',
@@ -121,8 +124,11 @@ export const translations = {
       techStack: 'Tech Stack'
     },
     projects: {
-      title: 'KARYA PILIHAN',
-      subtitle: 'Kumpulan proyek pilihan yang telah dikerjakan.'
+      title: 'SEMUA KARYA',
+      subtitle: 'Seluruh proyek publik di GitHub, ditambah karya pilihan untuk klien.',
+      live: 'Lihat Live',
+      code: 'Kode',
+      viewAll: 'Lihat semua di GitHub'
     },
     contact: {
       title: 'KONTAK',
@@ -200,8 +206,11 @@ export const translations = {
       techStack: '技术栈'
     },
     projects: {
-      title: '精选作品',
-      subtitle: '已完成项目的精选合集。'
+      title: '全部作品',
+      subtitle: 'GitHub 上的所有公开项目，以及精选客户案例。',
+      live: '在线演示',
+      code: '源代码',
+      viewAll: '在 GitHub 上查看全部'
     },
     contact: {
       title: '联系我们',
@@ -279,8 +288,11 @@ export const translations = {
       techStack: 'Stack Tecnológico'
     },
     projects: {
-      title: 'PROYECTOS SELECCIONADOS',
-      subtitle: 'Una colección de proyectos seleccionados que se han completado.'
+      title: 'TODOS LOS PROYECTOS',
+      subtitle: 'Todos los proyectos públicos en GitHub, más trabajos seleccionados para clientes.',
+      live: 'Ver Demo',
+      code: 'Código',
+      viewAll: 'Ver todo en GitHub'
     },
     contact: {
       title: 'CONTACTO',
@@ -358,8 +370,11 @@ export const translations = {
       techStack: 'Stack Technique'
     },
     projects: {
-      title: 'PROJETS SÉLECTIONNÉS',
-      subtitle: 'Une collection de projets choisis qui ont été réalisés.'
+      title: 'TOUS LES PROJETS',
+      subtitle: 'Tous les projets publics sur GitHub, plus des réalisations sélectionnées pour des clients.',
+      live: 'Voir en ligne',
+      code: 'Code',
+      viewAll: 'Tout voir sur GitHub'
     },
     contact: {
       title: 'CONTACT',
@@ -437,8 +452,11 @@ export const translations = {
       techStack: 'المكدس التقني'
     },
     projects: {
-      title: 'المشاريع المختارة',
-      subtitle: 'مجموعة من المشاريع المختارة التي تم إنجازها.'
+      title: 'جميع الأعمال',
+      subtitle: 'جميع المشاريع العامة على GitHub، بالإضافة إلى أعمال مختارة للعملاء.',
+      live: 'معاينة حية',
+      code: 'الكود',
+      viewAll: 'عرض الكل على GitHub'
     },
     contact: {
       title: 'اتصل بنا',
@@ -516,8 +534,11 @@ export const translations = {
       techStack: 'टेक स्टैक'
     },
     projects: {
-      title: 'चयनित कार्य',
-      subtitle: 'पूरे किए गए चयनित प्रोजेक्ट का संग्रह।'
+      title: 'सभी कार्य',
+      subtitle: 'GitHub पर सभी सार्वजनिक प्रोजेक्ट, साथ ही चुनिंदा क्लाइंट कार्य।',
+      live: 'लाइव डेमो',
+      code: 'कोड',
+      viewAll: 'GitHub पर सभी देखें'
     },
     contact: {
       title: 'संपर्क करें',
@@ -595,8 +616,11 @@ export const translations = {
       techStack: 'Stack Tecnológica'
     },
     projects: {
-      title: 'PROJETOS SELECIONADOS',
-      subtitle: 'Uma coleção de projetos escolhidos que foram concluídos.'
+      title: 'TODOS OS PROJETOS',
+      subtitle: 'Todos os projetos públicos no GitHub, mais trabalhos selecionados para clientes.',
+      live: 'Ver Ao Vivo',
+      code: 'Código',
+      viewAll: 'Ver tudo no GitHub'
     },
     contact: {
       title: 'CONTATO',
@@ -674,8 +698,11 @@ export const translations = {
       techStack: 'Технологический стек'
     },
     projects: {
-      title: 'ИЗБРАННЫЕ РАБОТЫ',
-      subtitle: 'Коллекция избранных проектов, которые были выполнены.'
+      title: 'ВСЕ РАБОТЫ',
+      subtitle: 'Все публичные проекты на GitHub, а также избранные работы для клиентов.',
+      live: 'Демо',
+      code: 'Код',
+      viewAll: 'Все проекты на GitHub'
     },
     contact: {
       title: 'КОНТАКТЫ',
@@ -753,8 +780,11 @@ export const translations = {
       techStack: '技術スタック'
     },
     projects: {
-      title: 'セレクテッドワークス',
-      subtitle: '完成したプロジェクトの厳選コレクション。'
+      title: 'すべての作品',
+      subtitle: 'GitHubのすべての公開プロジェクトと、厳選されたクライアントワーク。',
+      live: 'ライブデモ',
+      code: 'コード',
+      viewAll: 'GitHubですべて見る'
     },
     contact: {
       title: 'お問い合わせ',
